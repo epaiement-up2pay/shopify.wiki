@@ -23,7 +23,7 @@ Elles concernent les identifications de test de l’environnement de chaque mode
 > Des informations supplémentaires et d’identification de test:
 > - [Informations d’identification de test](https://doc.wirecard.com/CreditCard.html#CreditCard_TestCredentials)
 > - [Cartes de crédit de test sans 3D Secure](https://doc.wirecard.com/CreditCard.html#API_CC_TestCards_Non3D_Process)
-> - [Cartes de crédit de test avec 3D Secure](https://doc.wirecard.com/CreditCard.html#API_CC_TestCards_3D) 
+> - [Cartes de crédit de test avec 3D Secure](https://doc.wirecard.com/CreditCard.html#API_CC_TestCards_3D)
 
 ### Test du mode de paiement PayPal
 
@@ -37,7 +37,7 @@ Elles concernent les identifications de test de l’environnement de chaque mode
 
 | Nom | IBAN |
 | --- | --- |
-| Jane Doe | DE98ZZZ09999999999 |
+| Jane Doe | DE42512308000000060004 |
 
 > Des informations supplémentaires et d’identification de test sont disponibles [ici](https://doc.wirecard.com/SEPA.html#SEPADirectDebit_TestCredentials).
 
