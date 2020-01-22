@@ -25,4 +25,4 @@ Allez sur la page de configuration du mode de paiement en question pour une conf
 * [Pay by Bank app](Modes-De-Paiement-Pay-by-Bank-app)
 * [PayPal](Modes-De-Paiement-PayPal)
 * [Prélèvement SEPA](Modes-De-Paiement-Prélèvement-SEPA)
-* [Sofort.](Modes-De-Paiement-Prélèvement-Sofort.)
+* [Sofort.](Modes-De-Paiement-Sofort.)

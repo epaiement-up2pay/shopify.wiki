@@ -28,7 +28,7 @@ L’application Crédit Agricole Shopify prend en charge les modes de paiement s
 - [Pay by Bank app](Modes-De-Paiement-Pay-by-Bank-app)
 - [PayPal](Modes-De-Paiement-PayPal)
 - [Prélèvement SEPA](Modes-De-Paiement-Prélèvement-SEPA)
-- [Sofort.](Modes-De-Paiement-Prélèvement-Sofort.)
+- [Sofort.](Modes-De-Paiement-Sofort.)
 
 
 Tous les modes de paiement listés peuvent être testés gratuitement.
