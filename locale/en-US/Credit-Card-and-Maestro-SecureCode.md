@@ -14,7 +14,6 @@ The following six examples assist you in setting the limits according to the ord
 [![3D_Secure_Limits](img/thumbs/Credit_Agricole_Creditcard_3D_Secure_new_700px.png)](img/Credit_Agricole_Creditcard_3D_Secure_new.png) <br>
 
 ### 3-D Secure Only
-
 You can also require 3-D Secure for all payments.
 In this case, the 3-D Secure limits set are not considered, and all payments are processed with 3-D Secure.
 
@@ -50,6 +49,20 @@ The descriptor is the text representing an order on the consumer's bank statemen
   * Crédit Agricole Bank receives the transaction data from the Crédit Agricole processing platform, looks up the merchant address, consolidates static address details and dynamic sales data (including merchant name and merchant location) and routes the information and the settlement request to the issuer. The amount of information that will later appear on the consumer's card statement may vary from issuer to issuer.
 
 Enable this feature to send the descriptor with each request/response.
+
+## Challenge Indicator
+Use this feature to set your preference whether or not each credit card transaction should be subject to [**S**trong **C**ustomer **A**uthentication (SCA)](https://doc.wirecard.com/CreditCard.html#CreditCard_PSD2_SCA).
+
+> _The [**P**ayment **S**ervices **D**irective 2 (PSD2)](https://doc.wirecard.com/CreditCard.html#CreditCard_PSD2) aims to reduce fraud in the European e-commerce sector. It makes SCA mandatory for consumer-initiated online payments._
+
+Available options:
+
+* **No preference** (default).
+* **No challenge requested:** Select this option if you do not want to request SCA for each credit card transaction. Selecting this option may lead to a higher conversion rate, but could also increase the probability of fraud.
+
+  > _No shift of liability takes place._
+
+* **Challenge requested:** Select this option to request SCA for each credit card transaction. Selecting this option may help to reduce fraud, but could also lead to a lower conversion rate.
 
 # Post-Processing Operations
 Post-processing operations, such as refund, are currently not supported by the Crédit Agricole Shopify App. Use the Portail Smartpaiement Chargement des données en cours to execute post-processing operations.
