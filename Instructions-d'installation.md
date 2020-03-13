@@ -22,7 +22,7 @@ Obtenez votre adresse de boutique ainsi que vos informations d’identification 
 
 7. Cliquez sur **Enregistrer.**
 
-8. Le processus d’installation et d’activation est terminé. Contactez maintenant le [Support Crédit Agricole](Données-de-contact) pour [configurer](La-Configuration) séparément l’application pour chaque mode de paiement.
+8. Le processus d’installation et d’activation est terminé. Contactez maintenant le [support Crédit Agricole](Données-de-contact) pour [configurer](La-Configuration) séparément l’application pour chaque mode de paiement.
 
 ## Réactivation du prestataire de solutions de paiement
 
