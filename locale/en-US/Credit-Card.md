@@ -1,7 +1,5 @@
 Credit Card is one of the most popular payment methods worldwide. It allows the consumer (aka cardholder) to buy goods and services using a (virtual) credit card.
 
-Maestro SecureCode is a debit card by Mastercard, which is processed as Credit Card payment.
-
 # Credit Card Configuration
 To configure your Credit Card payments, please contact [Crédit Agricole Support](Contact-Information). Available Credit-Card-specific settings are listed below.
 

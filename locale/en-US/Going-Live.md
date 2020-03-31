@@ -11,5 +11,5 @@ Open the [Payment Providers](Installation) page in your store:</br>
 ![GoingLive](img/Credit_Agricole_goinglive_ed.png) </br>
 
 1. Enter the **Username** provided by [Crédit Agricole Support](Contact-Information).
-2. Enter the **Identification Code** (password) provided by [Crédit Agricole Support](Contact-Information).
+2. Enter the **Identification Code** provided by [Crédit Agricole Support](Contact-Information).
 3. Click **Save.** 

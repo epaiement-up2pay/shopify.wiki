@@ -1,7 +1,5 @@
 La carte de crédit est l’un des modes de paiement les plus fréquemment utilisés dans le monde. Elle permet au consommateur (détenteur de la carte) d’acheter des marchandises et services en utilisant une carte de crédit (virtuelle).
 
-Maestro SecureCode est une carte de débit Mastercard qui est traitée comme un paiement par carte de crédit.
-
 # Configuration Carte de crédit
 Pour configurer vos paiements par carte de crédit, contactez le [support Crédit Agricole](Données-de-contact). Les paramètres spécifiques au mode de paiement Carte de crédit disponibles sont listés ci-dessous.
 

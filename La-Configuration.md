@@ -21,7 +21,7 @@ Selon le mode de paiement, vous pouvez exécuter soit:
 * uniquement **Achat.**
 
 Allez sur la page de configuration du mode de paiement en question pour une configuration supplémentaire du mode de paiement :
-* [Carte de crédit et Maestro SecureCode](Modes-De-Paiement-Carte-de-crédit-et-Maestro-SecureCode)
+* [Carte de crédit](Modes-De-Paiement-Carte-de-crédit)
 * [Pay by Bank app](Modes-De-Paiement-Pay-by-Bank-app)
 * [PayPal](Modes-De-Paiement-PayPal)
 * [Prélèvement SEPA](Modes-De-Paiement-Prélèvement-SEPA)

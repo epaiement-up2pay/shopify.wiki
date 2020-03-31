@@ -24,7 +24,7 @@ Si vous avez besoin d’aide, contactez gratuitement l’[équipe support Crédi
 
 L’application Crédit Agricole Shopify prend en charge les modes de paiement suivants:
 
-- [Carte de crédit et Maestro SecureCode](Modes-De-Paiement-Carte-de-crédit-et-Maestro-SecureCode)
+- [Carte de crédit](Modes-De-Paiement-Carte-de-crédit)
 - [Pay by Bank app](Modes-De-Paiement-Pay-by-Bank-app)
 - [PayPal](Modes-De-Paiement-PayPal)
 - [Prélèvement SEPA](Modes-De-Paiement-Prélèvement-SEPA)

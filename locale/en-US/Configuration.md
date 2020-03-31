@@ -21,7 +21,7 @@ Depending on the payment method, you can execute either:
 * **Purchase** only.
 
 For further payment-method-specific configuration, go to the respective payment method configuration page:
-* [Credit Card and Maestro SecureCode](Credit-Card-and-Maestro-SecureCode)
+* [Credit Card](Credit-Card)
 * [Pay by Bank app](Pay-by-Bank-app)
 * [PayPal](PayPal)
 * [SEPA Direct Debit](SEPA-Direct-Debit)

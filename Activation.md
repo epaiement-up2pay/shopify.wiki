@@ -11,5 +11,5 @@ Ouvrez la page des [prestataires de solutions de paiement](Instructions-d'instal
 ![Activation](img/Credit_Agricole_goinglive_ed.png) </br>
 
 1. Entrez le **nom d’utilisateur** envoyé par le [support Crédit Agricole](Données-de-contact).
-2. Entrez le **code d’identification** (mot de passe) envoyé par le [support Crédit Agricole](Données-de-contact).
+2. Entrez le **code d’identification** envoyé par le [support Crédit Agricole](Données-de-contact).
 3. Cliquez sur **Enregistrer.**
