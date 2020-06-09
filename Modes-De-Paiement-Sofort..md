@@ -14,8 +14,8 @@ Le descripteur est le texte décrivant une commande sur le relevé bancaire du c
 * Avec le mode de paiement Sofort, le descripteur est *requis* à chaque demande/réponse. L’application assure que le descripteur soit envoyé à chaque demande/réponse.
 Le texte du descripteur est composé par défaut des 9 premiers caractères du nom de la boutique et du numéro de commande.  
   * Pour modifier le descripteur, contactez le [support Crédit Agricole](Données-de-contact).
-  * Caractères autorisés: ``voyelles infléchies``, ``0-9``,``a-z``,``A-Z``, `` ``, ``+``, ``,``, ``-``, ``.``  
-  * Longueur max.: 27 caractères.
+  * Caractères autorisés : ``voyelles infléchies``, ``0-9``,``a-z``,``A-Z``, `` ``, ``+``, ``,``, ``-``, ``.``  
+  * Longueur max. : 27 caractères.
 
 # Opérations de traitement ultérieur
 Les opérations de traitement ultérieur, par exemple le remboursement, ne sont actuellement pas prises en charge par l’application Crédit Agricole Shopify. Utilisez le Portail Smartpaiement Chargement des données en cours pour effectuer les opérations de traitement ultérieur.  

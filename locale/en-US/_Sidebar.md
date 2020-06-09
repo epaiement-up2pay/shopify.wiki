@@ -12,6 +12,7 @@
   * [PayPal](PayPal)
   * [SEPA Direct Debit](SEPA-Direct-Debit)
   * [Sofort.](Sofort.)
+* [Customization](Customization)
 * [Testing](Testing)
 * [Going Live](Going-Live)
 * [Uninstallation](Uninstallation)

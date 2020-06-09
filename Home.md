@@ -7,8 +7,8 @@
 
 ---
 
-Quelles sont les extensions de boutique Crédit Agricole? Pour en savoir plus, consultez notre page [Informations générales](Crédit-Agricole-Solution-e‐commerce).  
-Toutes les extensions de boutique Crédit Agricole sont gratuites; assurez-vous d’avoir accepté les [Conditions d’utilisation de Crédit Agricole](Conditions-d’utilisation) et les [Mentions légales](Mentions-légales).
+Quelles sont les extensions de boutique Crédit Agricole ? Pour en savoir plus, consultez notre page [Informations générales](Crédit-Agricole-Solution-e‐commerce).  
+Toutes les extensions de boutique Crédit Agricole sont gratuites ; assurez-vous d’avoir accepté les [Conditions d’utilisation de Crédit Agricole](Conditions-d’utilisation) et les [Mentions légales](Mentions-légales).
 
 <!--Start Exclusion--><!--Stop Exclusion-->
 
@@ -22,9 +22,9 @@ Si vous avez besoin d’aide, contactez gratuitement l’[équipe support Crédi
 
 ## Modes de paiement acceptés
 
-L’application Crédit Agricole Shopify prend en charge les modes de paiement suivants:
+L’application Crédit Agricole Shopify prend en charge les modes de paiement suivants :
 
-- [Carte de crédit](Modes-De-Paiement-Carte-de-crédit)
+- [Carte](Modes-De-Paiement-Carte)
 - [Pay by Bank app](Modes-De-Paiement-Pay-by-Bank-app)
 - [PayPal](Modes-De-Paiement-PayPal)
 - [Prélèvement SEPA](Modes-De-Paiement-Prélèvement-SEPA)
@@ -43,9 +43,9 @@ Tous les modes de paiement listés peuvent être testés gratuitement.
 
 ## Modes de paiement supplémentaires
 
-Vous souhaitez avoir des modes de paiement supplémentaires? [Contactez nos services](Données-de-contact).
+Vous souhaitez avoir des modes de paiement supplémentaires ? [Contactez nos services](Données-de-contact).
 
 ## Documentation officielle sur Shopify
 
-Vous souhaitez en savoir plus sur Shopify? Visitez la page web officielle de [documentation sur Shopify](https://help.shopify.com/en/manual/intro-to-shopify).
+Vous souhaitez en savoir plus sur Shopify ? Visitez la page web officielle de [documentation sur Shopify](https://help.shopify.com/en/manual/intro-to-shopify).
 Consultez la [documentation sur Shopify concernant les modes de paiement alternatifs](https://help.shopify.com/en/manual/payments/alternative-payments) pour plus d’informations sur les paiements.

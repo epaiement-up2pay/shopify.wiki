@@ -3,11 +3,11 @@
 
 ## Désinstallation de l’application
 
-1. Accédez à **Paramètres/Prestataires de solutions de paiement/Paiements alternatifs** et cliquez sur **Modifier:** </br>
+1. Accédez à **Paramètres/Prestataires de solutions de paiement/Paiements alternatifs** et cliquez sur **Modifier :** </br>
   ![Uninstallation_Step1](img/Credit_Agricole_uninstallation_step1_ed.png) </br>
 
-2. Désactivez l’application en cliquant sur **Désactiver:**</br>
+2. Désactivez l’application en cliquant sur **Désactiver :**</br>
   ![Uninstallation_Step2](img/Credit_Agricole_uninstallation_step2_ed.png) </br>
 
-3. La notification **« Fournisseur de solutions de paiement désactivée »** est affichée:</br>
+3. La notification **« Fournisseur de solutions de paiement désactivée »** est affichée :</br>
   ![Uninstallation_Step3](img/Credit_Agricole_uninstallation_step3_ed.png) </br>

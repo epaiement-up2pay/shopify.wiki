@@ -7,7 +7,7 @@ Contactez nos [équipes de vente](Données-de-contact) pour de plus amples infor
 
 ---
 
-Ouvrez la page des [prestataires de solutions de paiement](Instructions-d'installation) dans votre boutique:</br>
+Ouvrez la page des [prestataires de solutions de paiement](Instructions-d'installation) dans votre boutique :</br>
 ![Activation](img/Credit_Agricole_goinglive_ed.png) </br>
 
 1. Entrez le **nom d’utilisateur** envoyé par le [support Crédit Agricole](Données-de-contact).

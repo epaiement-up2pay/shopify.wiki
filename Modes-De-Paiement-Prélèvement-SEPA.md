@@ -12,19 +12,19 @@ Pour pouvoir proposer le prélèvement SEPA comme mode de paiement, vous devez d
 
 Pour obtenir l’identifiant créancier, les démarches à suivre varient selon les réglementations locales. Selon le pays d’origine, le marchand doit adresser une demande d’identifiant créancier auprès de l’autorité fiscale, locale ou auprès d’un autre organisme.  
 
-En Allemagne, le marchand doit faire une demande d’identifiant créancier auprès de la Banque fédérale d’Allemagne. Pour en savoir plus sur la démarche à suivre pour demander un identifiant créancier, consultez ce site: [http://www.bundesbank.de](https://www.bundesbank.de/en/tasks/payment-systems/sepa/creditor-identifier).
+En Allemagne, le marchand doit faire une demande d’identifiant créancier auprès de la Banque fédérale d’Allemagne. Pour en savoir plus sur la démarche à suivre pour demander un identifiant créancier, consultez ce site : [http://www.bundesbank.de](https://www.bundesbank.de/en/tasks/payment-systems/sepa/creditor-identifier).
 
-En Autriche, le marchand doit faire une demande d’identifiant créancier auprès de la Banque nationale d’Autriche. Pour en savoir plus sur la démarche à suivre pour demander un identifiant créancier en Autriche, consultez ce site: [www.oenb.at](https://www.oenb.at/meldewesen/meldebestimmungen/stammdaten/creditor-id.html).
+En Autriche, le marchand doit faire une demande d’identifiant créancier auprès de la Banque nationale d’Autriche. Pour en savoir plus sur la démarche à suivre pour demander un identifiant créancier en Autriche, consultez ce site : [www.oenb.at](https://www.oenb.at/meldewesen/meldebestimmungen/stammdaten/creditor-id.html).
 
 ## Action de paiement
-Deux actions de paiement différentes sont possibles avec le mode de paiement Prélèvement SEPA:
+Deux actions de paiement différentes sont possibles avec le mode de paiement Prélèvement SEPA :
 
-**1. Autorisation:** Les paiements des commandes ne sont pas capturés/facturés mais seulement autorisés par le consommateur, donc réservés uniquement. Pour les transactions de débit, vous devez confirmer/capturer le montant manuellement.
-   * Cette action de paiement du mode de paiement Prélèvement SEPA déclenche le type de transaction **autorisation.**
+**1. Autorisation :** Les paiements des commandes ne sont pas capturés/facturés mais seulement autorisés par le consommateur, donc réservés uniquement. Pour les transactions de débit, vous devez confirmer/capturer le montant manuellement.
+   * Cette action de paiement du mode de paiement Prélèvement SEPA déclenche le type de transaction **Autorisation.**
    * **Autorisation** est possible via les prestataires de services de paiement de Crédit Agricole Bank ou Hobex (pour les marchands en Autriche, en Allemagne et aux Pays-Bas).
 
-**2. Achat:** Les paiements des commandes sont capturés/facturés automatiquement.
-   * Cette action de paiement du mode de paiement Prélèvement SEPA déclenche le type de transaction **débit.**
+**2. Achat :** Les paiements des commandes sont capturés/facturés automatiquement.
+   * Cette action de paiement du mode de paiement Prélèvement SEPA déclenche le type de transaction **Débit.**
 
 Pour les paiements par prélèvement SEPA, une notification de prélèvement SEPA dûment remplie est obligatoire. Par conséquent, les paiements par prélèvement SEPA affichent le statut **En attente** pendant au moins deux jours.
 
@@ -34,7 +34,7 @@ Le descripteur est le texte décrivant une commande sur le relevé bancaire du c
 * Si le descripteur est **Désactivé,** le numéro de référence de la transaction est indiqué sur le relevé bancaire.
 * Si le descripteur est **Activé,** le texte du descripteur par défaut est composé des 9 premiers caractères du nom de la boutique et du numéro de commande.  
   * Pour modifier le descripteur, contactez le [support Crédit Agricole](Données-de-contact).
-  * Longueur max. du descripteur: 100 caractères.
+  * Longueur max. du descripteur : 100 caractères.
 
 Activez cette option pour envoyer le descripteur à chaque demande/réponse.
 

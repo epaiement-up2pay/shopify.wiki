@@ -3,17 +3,17 @@ Credit Card is one of the most popular payment methods worldwide. It allows the 
 # Credit Card Configuration
 To configure your Credit Card payments, please contact [Crédit Agricole Support](Contact-Information). Available Credit-Card-specific settings are listed below.
 
-## Non 3-D Secure and 3-D Secure Limits
-Depending on the order value, you might consider reducing payment risks and keeping the payment process simple. Therefore, the app allows configuring Non 3-D Secure and 3-D Secure limits.
+## Non 3D Secure and 3D Secure Limits
+Depending on the order value, you might consider reducing payment risks and keeping the payment process simple. Therefore, the app allows configuring Non 3D Secure and 3D Secure limits.
 
 The limit settings here need to match the limit settings defined in your acquirer contract. Acquiring contract settings may not be overruled by app settings.   
 
 The following six examples assist you in setting the limits according to the order value: <br>
 [![3D_Secure_Limits](img/thumbs/Credit_Agricole_Creditcard_3D_Secure_new_700px.png)](img/Credit_Agricole_Creditcard_3D_Secure_new.png) <br>
 
-### 3-D Secure Only
-You can also require 3-D Secure for all payments.
-In this case, the 3-D Secure limits set are not considered, and all payments are processed with 3-D Secure.
+### 3D Secure Only
+You can also require 3D Secure for all payments.
+In this case, the 3D Secure limits set are not considered, and all payments are processed with 3D Secure.
 
 ## Payment Action
 Credit Card payment can be performed using two different payment actions:  

@@ -1,13 +1,12 @@
-﻿L’application Pay by Bank de Mastercard facilite les virements bancaires mobiles. Les consommateurs peuvent effectuer
-des paiements via l’application de leur banque sans avoir à saisir leurs données de paiement et mots de passe.  
+﻿Pay by Bank app de Mastercard facilite les virements bancaires mobiles. Les consommateurs peuvent effectuer des paiements via l’application de leur banque sans avoir à saisir leurs données de paiement et mots de passe.  
 
-L’application Pay by Bank n’est actuellement *disponible qu’au Royaume-Uni.* L’application Pay by Bank peut être utilisée avec l’application Pingit de Barclays et avec les autres banques qui seront affiliées.
+Pay by Bank app n’est actuellement *disponible qu’au Royaume-Uni.* Pay by Bank app peut être utilisée avec l’application Pingit de Barclays et avec les autres banques qui seront affiliées.
 
-# Configuration application Pay by Bank
-Pour configurer vos paiements avec l’application Pay by Bank, contactez le [support Crédit Agricole](Données-de-contact). Les paramètres spécifiques au mode de paiement avec l’application Pay by Bank disponibles sont listés ci-dessous.  
+# Configuration Pay by Bank app
+Pour configurer vos paiements Pay by Bank app, contactez le [support Crédit Agricole](Données-de-contact). Les paramètres spécifiques au mode de paiement Pay by Bank app disponibles sont listés ci-dessous.  
 
 ## Action de paiement
-Les transactions via l’application Pay by Bank n’autorisent que l’action de paiement **Achat,** et la transaction **débit** est déclenchée avec le mode de paiement via l’application Pay by Bank.
+Les transactions par Pay by Bank app n’admettent que l’option **Achat** et la transaction **Débit** est déclenchée avec le mode de paiement Pay by Bank app.
 
 Les transactions réussies (par ex. les paiements de commandes) sont capturées/facturées automatiquement et ne doivent pas être confirmées manuellement.
 
@@ -17,7 +16,7 @@ Le descripteur est le texte décrivant une commande sur le relevé bancaire du c
 
 * Si le descripteur est **Désactivé,** l’émetteur/acquéreur génère une entrée par défaut pour chaque achat.
 
-* Si le descripteur est **Activé,** le texte du descripteur par défaut est composé des 9 premiers caractères du nom de la boutique et du numéro de commande. Pour modifier le descripteur, contactez le [support Crédit Agricole](Données-de-contact). Longueur max.: 64 caractères.
+* Si le descripteur est **Activé,** le texte du descripteur par défaut est composé des 9 premiers caractères du nom de la boutique et du numéro de commande. Pour modifier le descripteur, contactez le [support Crédit Agricole](Données-de-contact). Longueur max. : 64 caractères.
 
 Activez cette option pour envoyer le descripteur à chaque demande/réponse.
 

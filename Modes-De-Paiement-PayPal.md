@@ -4,14 +4,14 @@
 Pour configurer vos paiements PayPal, contactez le [support Crédit Agricole](Données-de-contact). Les paramètres spécifiques au mode de paiement PayPal disponibles sont listés ci-dessous.
 
 ## Action de paiement
-Deux actions de paiement différentes sont possibles avec le mode de paiement PayPal:  
+Deux actions de paiement différentes sont possibles avec le mode de paiement PayPal :  
 
-**1. Autorisation:** Les paiements des commandes ne sont pas capturés/facturés mais seulement autorisés par le consommateur, donc uniquement réservés. Pour les transactions de débit, vous devez confirmer/capturer le montant manuellement.
-  * Cette action de paiement du mode de paiement PayPal déclenche le type de transaction **autorisation.**
+**1. Autorisation :** Les paiements des commandes ne sont pas capturés/facturés mais seulement autorisés par le consommateur, donc uniquement réservés. Pour les transactions de débit, vous devez confirmer/capturer le montant manuellement.
+  * Cette action de paiement du mode de paiement PayPal déclenche le type de transaction **Autorisation.**
   * La commande créée aura le statut **Autorisé.**
 
-**2. Achat:** Les paiements des commandes sont capturés/facturés automatiquement.
-  * Cette action de paiement du mode de paiement PayPal déclenche le type de transaction **achat.**
+**2. Achat :** Les paiements des commandes sont capturés/facturés automatiquement.
+  * Cette action de paiement du mode de paiement PayPal déclenche le type de transaction **Achat.**
   * La commande créée aura le statut **En cours de traitement.**
 
 ## Panier de commande
@@ -24,7 +24,7 @@ Le descripteur est le texte décrivant une commande sur le relevé bancaire du c
 * Si le descripteur est **Activé,** le texte du descripteur par défaut est composé des 9 premiers caractères du nom de la boutique et du numéro de commande.  
   * Pour modifier le descripteur, contactez le [support Crédit Agricole](Données-de-contact).
   * Caractères autorisés : ``voyelles infléchies``, ``0-9``,``a-z``,``A-Z``, `` ``, ``+``, ``,``, ``-``, ``.``
-  * Longueur max.: 27 caractères.
+  * Longueur max. : 27 caractères.
 
 Activez cette option pour envoyer le descripteur à chaque demande/réponse.
 
