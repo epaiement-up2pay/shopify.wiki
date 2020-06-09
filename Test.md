@@ -6,25 +6,25 @@ Vous pouvez tester gratuitement tous les modes de paiement. Vous trouvez dans ce
 
 2. Sélectionnez **Passerelle de paiement Crédit Agricole** dans le menu déroulant **Paiements alternatifs.**
 
-3. Entrez les informations d’identification de test de la passerelle de paiement Crédit Agricole:
-  * Nom d’utilisateur: informations d’identification de test
-  * Mot de passe: informations d’identification de test
+3. Entrez les informations d’identification de test de la passerelle de paiement Crédit Agricole :
+  * Nom d’utilisateur : informations d’identification de test
+  * Mot de passe : informations d’identification de test
 
 ## Autres informations d’identification de test
 
-Elles concernent les identifications de test de l’environnement de chaque mode de paiement:
+Elles concernent les identifications de test de l’environnement de chaque mode de paiement :
 
-### Test du mode de paiement carte de crédit (3D Secure)
+### Test du mode de paiement Carte (3D Secure)
 
 | Marque | Numéro de carte  | Date d’expiration | Code CVC | Mot de passe ACS |
 | ------ | ---------------- | ----------------- | -------- | ---------------- |
 | Visa   | 4012000300001003 | 01/2023           | 003      | wirecard         |
 
-> Des informations supplémentaires et d’identification de test:
-- [Informations d’identification de test](https://doc.wirecard.com/CC_Main.html#CreditCard_TestCredentials)
-- [Cartes de crédit de test sans 3D Secure](https://doc.wirecard.com/CC_Main.html#API_CC_TestCards_Non3D_Process)
-- [Cartes de crédit de test avec 3D Secure](https://doc.wirecard.com/CC_Main.html#API_CC_TestCards_3D)
-- [Cartes de crédit de test avec 3D Secure 2](https://doc.wirecard.com/CC_Main.html#CreditCard_3DS2_TestCards)
+> Des informations supplémentaires et d’identification de test :
+> - [Informations d’identification de test](https://doc.wirecard.com/CC_Main.html#CreditCard_TestCredentials)
+> - [Cartes de test sans 3D Secure](https://doc.wirecard.com/CC_Main.html#API_CC_TestCards_Non3D_Process)
+> - [Cartes de test avec 3D Secure](https://doc.wirecard.com/CC_Main.html#API_CC_TestCards_3D)
+> - [Cartes de test avec 3D Secure 2](https://doc.wirecard.com/CC_Main.html#CreditCard_3DS2_TestCards)
 
 ### Test du mode de paiement PayPal
 
@@ -34,7 +34,7 @@ Elles concernent les identifications de test de l’environnement de chaque mode
 
 > Des informations supplémentaires et d’identification de test sont disponibles [ici](https://doc.wirecard.com/PayPal_Main.html#PayPal_TestCredentials).
 
-### Test du mode de paiement prélèvement SEPA
+### Test du mode de paiement Prélèvement SEPA
 
 | Nom      | IBAN               |
 | -------- | ------------------ |
